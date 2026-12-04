@@ -1,6 +1,6 @@
 > **Note:** This is the first version (v1) of Mr.Food, built with FastAPI and a vanilla JS PWA frontend. The project was later rebuilt as a separate React + FastAPI application with a hardened session and CSRF design.
 
-# Mr.Food v2 — AI-Powered Nutrition Assistant
+# Mr.Food v1 — AI-Powered Nutrition Assistant
 
 Mr.Food is a web application that uses artificial intelligence for recipe generation, calorie analysis from photos, nutrition tracking, and a ChefBot chat assistant. It runs on a FastAPI backend with PostgreSQL and a vanilla HTML/CSS/JS frontend.
 
