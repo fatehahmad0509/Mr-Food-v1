@@ -37,7 +37,7 @@ Mr.Food is a web application that uses artificial intelligence for recipe genera
 - **Rate Limiting:** SlowAPI
 - **Frontend:** Vanilla HTML/CSS/JS, Phosphor Icons, Inter Font
 
-## What's New in v2
+## Feature Highlights
 
 ### New Features
 
@@ -132,4 +132,4 @@ uvicorn main:app --reload
 
 ---
 
-*Mr.Food v2 — 2026*
+*Mr.Food v1 — 2026*
